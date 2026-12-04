@@ -340,7 +340,7 @@ Explore more high-resolution renders complete with exact coordinates and C++ sou
   <tr>
     <td align="center">
       <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_136.png">
-        <img src=""><br>
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Mandelbrot_Set_Image_136.png/250px-Mandelbrot_Set_Image_136.png"><br>
         Mandelbrot Set Image 136
       </a>
     </td>
@@ -911,7 +911,7 @@ ffmpeg -y -stream_loop 3 -framerate 30 -i Mandelbrot%%03d.bmp -c:v h264_nvenc -r
   <tr>
     <td align="center">
       <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_136.png">
-        <img src=""><br>
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Mandelbrot_Set_Image_136.png/250px-Mandelbrot_Set_Image_136.png"><br>
         Mandelbrot Set Image 136
       </a>
     </td>
