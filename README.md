@@ -37,18 +37,12 @@ the heavy fractal math is calculated only once, while all 255 variations are pro
 
 
 ```C++
-case 5: absc_str = "-1.74994586497557459407526067070055710001"; 
-ordi_str = "-0.0000000852088539604644334731909824511"; 
-size_str = "7.17e-36"; break;
+-1.74919762896578937419423768162729211653261585574161734756645570271259437106847945278504682550816934045282325615313706
+-0.0000004253077715244042272585501215924940115095651514128365051648578746521975467051762910002043554114332125868777767
+1.34e-113
 ```
-![Mandelbrot Set](Mandelbrot%20Set%20Image%205.jpg)
 
-
-
-
-
-
-
+![Mandelbrot Set](Mandelbrot%20Set%20Image%201.jpg)
 
 
 ## Credits & Acknowledgments
@@ -78,12 +72,14 @@ blended directly in RGB color space to eliminate chromatic noise.
 * **Pure C++11 Multi-threading:** High-speed parallel computing built directly into the language standard, scaling 
 transparently across CPU architectures.
 
+
 ```C++
-case 1: absc_str = "-1.74919762896578937419423768162729211653261585574161734756645570271259437106847945278504682550816934045282325615313706"; 
-ordi_str = "-0.0000004253077715244042272585501215924940115095651514128365051648578746521975467051762910002043554114332125868777767"; 
-size_str = "1.34e-113"; break;
+-0.843233764530751513324611730003844788663891317894291476942
+0.223818041558069959139898295480311440395574821870538878074
+2.66e-52
 ```
-![Mandelbrot Set](Mandelbrot%20Set%20Image%201.jpg)
+
+![Mandelbrot Set](Mandelbrot%20Set%20Image%202.jpg)
 
 
 ## Arbitrary Precision Arithmetic (Infinite Depth)
@@ -111,11 +107,12 @@ calculating relative deviations (deltas), accelerating frame generation up to 10
 
 
 ```C++
-case 2: absc_str = "-1.74907816150520173167912454515663360420734509948112463480292338384"; 
-ordi_str = "-0.00000550991906629096602513098567268615714673236269915508056068145"; 
-size_str = "1.53e-62"; break;
+-0.12702288604303376058504940552835636145639339878096842408417373730142
+-0.98728474138900681012772182210671973643707041031463043446236865072278
+6.18e-64
 ```
-![Mandelbrot Set](Mandelbrot%20Set%20Image%202.jpg)
+
+![Mandelbrot Set](Mandelbrot%20Set%20Image%203.jpg)
 
 
 ## Dynamic Reference Relocalization (Orbit Re-basing)
@@ -147,11 +144,12 @@ step. This drastically minimizes CPU clock cycles and delivers an exponential sp
 uniform filaments of the Mandelbrot set.
 
 ```C++
-case 3: absc_str = "-1.7489436617686633372073552153211507258063533373824414679761"; 
-ordi_str = "-0.0000073748967541889836640985849393311615399776865199722998"; 
-size_str = "1.01e-55"; break;
+-1.028457781372052547774824579171003431968291180173
+0.361463930751890432883338309925137437795829478445
+1.54e-44
 ```
-![Mandelbrot Set](Mandelbrot%20Set%20Image%203.jpg)
+
+![Mandelbrot Set](Mandelbrot%20Set%20Image%204.jpg)
 
 
 
@@ -190,11 +188,12 @@ than raw iteration values, we completely eradicate "chromatic noise."
 an ultra-smooth, continuous gradient and pristine image quality that standard 8-bit or index-based renderers simply cannot match.
 
 ```C++
-case 4: absc_str = "-1.7491311840575335110236048528001036247123430447933925298694915282522178938437759580179"; 
-ordi_str = "-0.001996960702541036804654299663680287246637758588467627907752429037173153157138373325"; 
-size_str = "2.84e-82"; break;
+-0.15442839513456910831154037876308585555456272675929093923317736690951731706018
+-1.03085800899712293654735752953096561393078350295040719413811301714488479775376
+6.69e-70
 ```
-![Mandelbrot Set](Mandelbrot%20Set%20Image%204.jpg)
+
+![Mandelbrot Set](Mandelbrot%20Set%20Image%205.jpg)
 
 
 
@@ -232,10 +231,11 @@ The Red, Green, and Blue channels are calculated using sine and cosine waves:
 ```
 
 ```C++
-case 6: absc_str = "-1.267078059171397835210199054200436920994876769284288837862647"; 
-ordi_str = "-0.123788215196292957558264285607075473360968832625384429809391"; 
-size_str = "2.4e-57"; break;
+-1.74994586497557459407526067070056751381831316047338915106921726371136286375
+-0.00000008520885396046443347319097254729494707689652166633384350446916846
+2.76e-67
 ```
+
 ![Mandelbrot Set](Mandelbrot%20Set%20Image%206.jpg)
 
 
@@ -266,10 +266,11 @@ If you have an NVIDIA graphics card, you can significantly speed up the encoding
 ffmpeg -y -stream_loop 3 -framerate 30 -i Mandelbrot%%03d.bmp -c:v h264_nvenc -rc constqp -qp 20 -profile:v high -coder 1 -rc-lookahead 32 -pix_fmt yuv420p Mandelbrot.mp4
 
 ```C++
-case 7: absc_str = "-1.99999543561201124623198345433951143502785679245726844745821388800402678499411681518036306219179273434395557574279985918047221291197081186140687781560831995";
-ordi_str = "-0.00000000000000000000000026198152173811047783694060060607013913873144250985383083459221663448338433592617272786772587281530484110756597337683912309313885172";
-size_str = "1.15e-119"; break;
+-1.768734266427178735337849504695613297946494032527666292312769508676679575046087006188446
+-0.002008246336654891835199759666252538248655744929468663849355283252270560968554332442648
+3.6e-82
 ```
+
 ![Mandelbrot Set](Mandelbrot%20Set%20Image%207.jpg)
 
 
@@ -295,18 +296,14 @@ The file must contain three numbers separated by a newline:
 *    Ordinate (Center Y coordinate)
 *    Size (Zoom level/Area size)
 
-Example file:
-```C++
--1.758008286774384722
--0.012039512139649579
-7.3e-15
-```
+
 
 ```C++
-case 8: absc_str = "-0.843233764530751513324611730003844788663891317894291476942";
-ordi_str = "0.223818041558069959139898295480311440395574821870538878074";
-size_str = "2.66e-52"; break;
+-1.7684538941684279965672180902693633805524885391481728037381829239312684040868602418851364617696621297501116153932475975042197615101826952900630450552523246829147523794234324149620578050685312315
+-0.001976777233184135822412046752535357155984939730818282953557060957214685953353695374627966510869788729724534731426418901577585510105850055875080404252098443136091208998361862693990596739274884
+5.5e-178
 ```
+
 ![Mandelbrot Set](Mandelbrot%20Set%20Image%208.jpg)
 
 
@@ -322,23 +319,111 @@ The Mandelbrot set exists independently of our minds and technology. It is an in
 has always existed.
 
 
+**[Download Latest Version (Windows & Linux)](https://github.com/Divetoxx/Mandelbrot/releases)**
+
 ```C++
-case 9: absc_str = "-0.12702288604303376058504940552835636145639339878096842408417373730142";
-ordi_str = "-0.98728474138900681012772182210671973643707041031463043446236865072278";
-size_str = "6.18e-64"; break;
+-1.791959621773670199982760290285134234720014667536718700097404243921192099290972859161932776655100830775456601605748473596722
+-0.000000023312033691689496911167858499844017387094859770101206660096067118261881158755536315752503308095675592884423100285669
+3.44e-119
 ```
+
 ![Mandelbrot Set](Mandelbrot%20Set%20Image%209.jpg)
 
 
 
-**[Download Latest Version (Windows & Linux)](https://github.com/Divetoxx/Mandelbrot/releases)**
-
 
 ## Gallery on Wikimedia Commons
 
-Explore more high-resolution renders (including the full series from Image #107+,) complete with exact coordinates and C++ source code on **Wikimedia Commons**:
+Explore more high-resolution renders complete with exact coordinates and C++ source code on **Wikimedia Commons**:
 
-
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_136.png">
+        <img src=""><br>
+        Mandelbrot Set Image 136
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_135.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Mandelbrot_Set_Image_135.png/250px-Mandelbrot_Set_Image_135.png"><br>
+        Mandelbrot Set Image 135
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_134.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mandelbrot_Set_Image_134.png/250px-Mandelbrot_Set_Image_134.png"><br>
+        Mandelbrot Set Image 134
+      </a>
+    </td>
+  </tr>
+</table>
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_133.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Mandelbrot_Set_Image_133.png/250px-Mandelbrot_Set_Image_133.png"><br>
+        Mandelbrot Set Image 133
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_132.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Mandelbrot_Set_Image_132.png/250px-Mandelbrot_Set_Image_132.png"><br>
+        Mandelbrot Set Image 132
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_131.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Mandelbrot_Set_Image_131.png/250px-Mandelbrot_Set_Image_131.png"><br>
+        Mandelbrot Set Image 131
+      </a>
+    </td>
+  </tr>
+</table>
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_130.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Mandelbrot_Set_Image_130.png/250px-Mandelbrot_Set_Image_130.png"><br>
+        Mandelbrot Set Image 130
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_129.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Mandelbrot_Set_Image_129.png/250px-Mandelbrot_Set_Image_129.png"><br>
+        Mandelbrot Set Image 129
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_128.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Mandelbrot_Set_Image_128.png/250px-Mandelbrot_Set_Image_128.png"><br>
+        Mandelbrot Set Image 128
+      </a>
+    </td>
+  </tr>
+</table>
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_127.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Mandelbrot_Set_Image_127.png/250px-Mandelbrot_Set_Image_127.png"><br>
+        Mandelbrot Set Image 127
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_126.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Mandelbrot_Set_Image_126.png/250px-Mandelbrot_Set_Image_126.png"><br>
+        Mandelbrot Set Image 126
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_125.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Mandelbrot_Set_Image_125.png/250px-Mandelbrot_Set_Image_125.png"><br>
+        Mandelbrot Set Image 125
+      </a>
+    </td>
+  </tr>
+</table>
 <table align="center">
   <tr>
     <td align="center">
@@ -506,11 +591,12 @@ Explore more high-resolution renders (including the full series from Image #107+
 
 
 ```C++
-case 5: absc_str = "-1.74994586497557459407526067070055710001"; 
-ordi_str = "-0.0000000852088539604644334731909824511"; 
-size_str = "7.17e-36"; break;
+-1.74919762896578937419423768162729211653261585574161734756645570271259437106847945278504682550816934045282325615313706
+-0.0000004253077715244042272585501215924940115095651514128365051648578746521975467051762910002043554114332125868777767
+1.34e-113
 ```
-![Mandelbrot Set](Mandelbrot%20Set%20Image%205.jpg)
+
+![Mandelbrot Set](Mandelbrot%20Set%20Image%201.jpg)
 
 
 ## Благодарности и признание авторства (Credits & Acknowledgments)
@@ -545,11 +631,12 @@ double процессора.
 
 
 ```C++
-case 1: absc_str = "-1.74919762896578937419423768162729211653261585574161734756645570271259437106847945278504682550816934045282325615313706"; 
-ordi_str = "-0.0000004253077715244042272585501215924940115095651514128365051648578746521975467051762910002043554114332125868777767"; 
-size_str = "1.34e-113"; break;
+-0.843233764530751513324611730003844788663891317894291476942
+0.223818041558069959139898295480311440395574821870538878074
+2.66e-52
 ```
-![Mandelbrot Set](Mandelbrot%20Set%20Image%201.jpg)
+
+![Mandelbrot Set](Mandelbrot%20Set%20Image%202.jpg)
 
 
 ## Безграничная точность (Arbitrary Precision Arithmetic)
@@ -579,11 +666,12 @@ size_str = "1.34e-113"; break;
 что обеспечивает колоссальный выигрыш в производительности и ускоряет генерацию кадра до 1000 раз!
 
 ```C++
-case 2: absc_str = "-1.74907816150520173167912454515663360420734509948112463480292338384"; 
-ordi_str = "-0.00000550991906629096602513098567268615714673236269915508056068145"; 
-size_str = "1.53e-62"; break;
+-0.12702288604303376058504940552835636145639339878096842408417373730142
+-0.98728474138900681012772182210671973643707041031463043446236865072278
+6.18e-64
 ```
-![Mandelbrot Set](Mandelbrot%20Set%20Image%202.jpg)
+
+![Mandelbrot Set](Mandelbrot%20Set%20Image%203.jpg)
 
 
 
@@ -618,11 +706,12 @@ size_str = "1.53e-62"; break;
 на гладких участках множества Мандельброта.
 
 ```C++
-case 3: absc_str = "-1.7489436617686633372073552153211507258063533373824414679761"; 
-ordi_str = "-0.0000073748967541889836640985849393311615399776865199722998"; 
-size_str = "1.01e-55"; break;
+-1.028457781372052547774824579171003431968291180173
+0.361463930751890432883338309925137437795829478445
+1.54e-44
 ```
-![Mandelbrot Set](Mandelbrot%20Set%20Image%203.jpg)
+
+![Mandelbrot Set](Mandelbrot%20Set%20Image%204.jpg)
 
 
 
@@ -658,11 +747,12 @@ size_str = "1.01e-55"; break;
 
 
 ```C++
-case 4: absc_str = "-1.7491311840575335110236048528001036247123430447933925298694915282522178938437759580179"; 
-ordi_str = "-0.001996960702541036804654299663680287246637758588467627907752429037173153157138373325"; 
-size_str = "2.84e-82"; break;
+-0.15442839513456910831154037876308585555456272675929093923317736690951731706018
+-1.03085800899712293654735752953096561393078350295040719413811301714488479775376
+6.69e-70
 ```
-![Mandelbrot Set](Mandelbrot%20Set%20Image%204.jpg)
+
+![Mandelbrot Set](Mandelbrot%20Set%20Image%205.jpg)
 
 
 
@@ -712,10 +802,11 @@ size_str = "2.84e-82"; break;
 
 
 ```C++
-case 6: absc_str = "-1.267078059171397835210199054200436920994876769284288837862647"; 
-ordi_str = "-0.123788215196292957558264285607075473360968832625384429809391"; 
-size_str = "2.4e-57"; break;
+-1.74994586497557459407526067070056751381831316047338915106921726371136286375
+-0.00000008520885396046443347319097254729494707689652166633384350446916846
+2.76e-67
 ```
+
 ![Mandelbrot Set](Mandelbrot%20Set%20Image%206.jpg)
 
 
@@ -746,10 +837,11 @@ ffmpeg -y -stream_loop 3 -framerate 30 -i Mandelbrot%%03d.bmp -c:v libx264 -refs
 ffmpeg -y -stream_loop 3 -framerate 30 -i Mandelbrot%%03d.bmp -c:v h264_nvenc -rc constqp -qp 20 -profile:v high -coder 1 -rc-lookahead 32 -pix_fmt yuv420p Mandelbrot.mp4
 
 ```C++
-case 7: absc_str = "-1.99999543561201124623198345433951143502785679245726844745821388800402678499411681518036306219179273434395557574279985918047221291197081186140687781560831995";
-ordi_str = "-0.00000000000000000000000026198152173811047783694060060607013913873144250985383083459221663448338433592617272786772587281530484110756597337683912309313885172";
-size_str = "1.15e-119"; break;
+-1.768734266427178735337849504695613297946494032527666292312769508676679575046087006188446
+-0.002008246336654891835199759666252538248655744929468663849355283252270560968554332442648
+3.6e-82
 ```
+
 ![Mandelbrot Set](Mandelbrot%20Set%20Image%207.jpg)
 
 
@@ -775,18 +867,13 @@ size_str = "1.15e-119"; break;
 *    Ordinate (Координата Y центра)
 *    Size (Масштаб/Размер области)
 
-Вот так:
-```C++
--1.758008286774384722
--0.012039512139649579
-7.3e-15
-```
 
 ```C++
-case 8: absc_str = "-0.843233764530751513324611730003844788663891317894291476942";
-ordi_str = "0.223818041558069959139898295480311440395574821870538878074";
-size_str = "2.66e-52"; break;
+-1.7684538941684279965672180902693633805524885391481728037381829239312684040868602418851364617696621297501116153932475975042197615101826952900630450552523246829147523794234324149620578050685312315
+-0.001976777233184135822412046752535357155984939730818282953557060957214685953353695374627966510869788729724534731426418901577585510105850055875080404252098443136091208998361862693990596739274884
+5.5e-178
 ```
+
 ![Mandelbrot Set](Mandelbrot%20Set%20Image%208.jpg)
 
 
@@ -804,23 +891,110 @@ size_str = "2.66e-52"; break;
 
 
 
-```C++
-case 9: absc_str = "-0.12702288604303376058504940552835636145639339878096842408417373730142";
-ordi_str = "-0.98728474138900681012772182210671973643707041031463043446236865072278";
-size_str = "6.18e-64"; break;
-```
-![Mandelbrot Set](Mandelbrot%20Set%20Image%209.jpg)
-
-
-
 **[Скачать последнюю версию (Windows и Linux)](https://github.com/Divetoxx/Mandelbrot/releases)**
+
+
+```C++
+-1.791959621773670199982760290285134234720014667536718700097404243921192099290972859161932776655100830775456601605748473596722
+-0.000000023312033691689496911167858499844017387094859770101206660096067118261881158755536315752503308095675592884423100285669
+3.44e-119
+```
+
+![Mandelbrot Set](Mandelbrot%20Set%20Image%209.jpg)
 
 
 ## Галерея на Викискладе (Wikimedia Commons)
 
-Больше рендеров высокого разрешения (включая серию изображений с № 107 и выше), с полными координатами и исходным кодом доступно в коллекции на **Wikimedia Commons**:
+Больше рендеров высокого разрешения с полными координатами и исходным кодом доступно в коллекции на **Wikimedia Commons**:
 
-
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_136.png">
+        <img src=""><br>
+        Mandelbrot Set Image 136
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_135.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Mandelbrot_Set_Image_135.png/250px-Mandelbrot_Set_Image_135.png"><br>
+        Mandelbrot Set Image 135
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_134.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mandelbrot_Set_Image_134.png/250px-Mandelbrot_Set_Image_134.png"><br>
+        Mandelbrot Set Image 134
+      </a>
+    </td>
+  </tr>
+</table>
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_133.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Mandelbrot_Set_Image_133.png/250px-Mandelbrot_Set_Image_133.png"><br>
+        Mandelbrot Set Image 133
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_132.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Mandelbrot_Set_Image_132.png/250px-Mandelbrot_Set_Image_132.png"><br>
+        Mandelbrot Set Image 132
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_131.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Mandelbrot_Set_Image_131.png/250px-Mandelbrot_Set_Image_131.png"><br>
+        Mandelbrot Set Image 131
+      </a>
+    </td>
+  </tr>
+</table>
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_130.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Mandelbrot_Set_Image_130.png/250px-Mandelbrot_Set_Image_130.png"><br>
+        Mandelbrot Set Image 130
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_129.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Mandelbrot_Set_Image_129.png/250px-Mandelbrot_Set_Image_129.png"><br>
+        Mandelbrot Set Image 129
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_128.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Mandelbrot_Set_Image_128.png/250px-Mandelbrot_Set_Image_128.png"><br>
+        Mandelbrot Set Image 128
+      </a>
+    </td>
+  </tr>
+</table>
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_127.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Mandelbrot_Set_Image_127.png/250px-Mandelbrot_Set_Image_127.png"><br>
+        Mandelbrot Set Image 127
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_126.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Mandelbrot_Set_Image_126.png/250px-Mandelbrot_Set_Image_126.png"><br>
+        Mandelbrot Set Image 126
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_125.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Mandelbrot_Set_Image_125.png/250px-Mandelbrot_Set_Image_125.png"><br>
+        Mandelbrot Set Image 125
+      </a>
+    </td>
+  </tr>
+</table>
 <table align="center">
   <tr>
     <td align="center">
