@@ -1,5 +1,6 @@
 [![Language](https://img.shields.io/badge/Language-English-blue)](#english)
 [![Язык](https://img.shields.io/badge/Язык-Русский-red)](#russian)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
 
 [![Download windows](https://img.shields.io/badge/Download-Windows-brightgreen)](https://github.com/Divetoxx/Mandelbrot/releases/latest/download/Mandelbrot_windows_x64.zip)
 [![Download linux](https://img.shields.io/badge/Download-Linux-orange?logo=linux&logoColor=white)](https://github.com/Divetoxx/Mandelbrot/releases/latest/download/Mandelbrot_linux_x64.tar.gz)
@@ -306,6 +307,10 @@ The file must contain three numbers separated by a newline:
 
 ![Mandelbrot Set](Mandelbrot%20Set%20Image%208.jpg)
 
+
+## License
+
+This project's source code is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
 
 
 ## The Mandelbrot Set: A Mathematical Absolute
@@ -876,6 +881,10 @@ ffmpeg -y -stream_loop 3 -framerate 30 -i Mandelbrot%%03d.bmp -c:v h264_nvenc -r
 
 ![Mandelbrot Set](Mandelbrot%20Set%20Image%208.jpg)
 
+
+## Лицензия
+
+Исходный код этого проекта распространяется под лицензией **MIT** - подробности смотрите в файле [LICENSE](LICENSE).
 
 
 
